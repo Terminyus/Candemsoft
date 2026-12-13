@@ -7,8 +7,9 @@ import { KeyRoom } from "./KeyRoom";
 import { OrpigoRoom } from "./OrpigoRoom";
 import { QrRoom } from "./QrRoom";
 import { SeyyahRoom } from "./SeyyahRoom";
+import { VeriRoundRoom } from "./VeriRoundRoom";
 
-const rooms = { seyyah: SeyyahRoom, orpigo: OrpigoRoom, "kisisel-qr": QrRoom, candemfit: FitRoom } as const;
+const rooms = { seyyah: SeyyahRoom, orpigo: OrpigoRoom, "kisisel-qr": QrRoom, candemfit: FitRoom, veriround: VeriRoundRoom } as const;
 // Rooms that also make sense before the apps are in the stores (the product site is live).
 const preLaunch = { candemkey: CandemkeyRoom } as const;
 

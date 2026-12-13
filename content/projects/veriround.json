@@ -1,0 +1,60 @@
+{
+  "slug": "veriround",
+  "name": "VeriRound",
+  "url": "https://veriround.com/",
+  "status": "live",
+  "order": 4.5,
+  "featured": true,
+  "ownProduct": true,
+  "categories": [
+    "web"
+  ],
+  "type": {
+    "tr": "Web uygulaması ve tanıtım sitesi",
+    "en": "Web app and website",
+    "es": "Aplicación web y sitio web"
+  },
+  "sector": {
+    "tr": "Şube denetimi ve geri bildirim",
+    "en": "Branch audits and feedback",
+    "es": "Auditoría y opiniones"
+  },
+  "summary": {
+    "tr": "VeriRound, şube denetimi ile müşteri geri bildirimini tek panelde toplar: form kurucu, QR anketi, ziyaret planlama, raporlar ve düzeltici aksiyonlar.",
+    "en": "VeriRound brings branch audits and customer feedback into one panel: a form builder, QR surveys, visit planning, reports and corrective actions for teams.",
+    "es": "VeriRound une auditorías de sucursales y opiniones de clientes en un panel: creador de formularios, encuestas QR, visitas, informes y acciones correctivas."
+  },
+  "year": null,
+  "services": [
+    "web",
+    "ui-ux"
+  ],
+  "stack": [],
+  "caseStudy": {
+    "challenge": {
+      "tr": "",
+      "en": "",
+      "es": ""
+    },
+    "approach": {
+      "tr": "",
+      "en": "",
+      "es": ""
+    },
+    "outcome": {
+      "tr": "",
+      "en": "",
+      "es": ""
+    }
+  },
+  "images": {
+    "desktop": "/projects/veriround/desktop.webp",
+    "mobile": "/projects/veriround/mobile.webp"
+  },
+  "_todo": "year, stack ve caseStudy alanlarını doldurun. Boş alanlar sitede gösterilmez.",
+  "metaTitle": {
+    "tr": "VeriRound Şube Denetimi ve Geri Bildirim | Candemsoft",
+    "en": "VeriRound Branch Audit and Feedback | Candemsoft",
+    "es": "VeriRound Auditoría de Sucursales | Candemsoft"
+  }
+}

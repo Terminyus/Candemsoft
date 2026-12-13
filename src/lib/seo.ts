@@ -249,7 +249,10 @@ const softwareCategories: Record<string, string> = {
   "kisisel-qr": "BusinessApplication",
   candemfit: "HealthApplication",
   candemkey: "UtilitiesApplication",
+  veriround: "BusinessApplication",
 };
+
+const paidProducts = new Set(["veriround"]);
 
 /** SoftwareApplication / MobileApplication structured data for a product with store links. */
 export function softwareJsonLd(lang: Locale, product: Product, name: string, pageUrl?: string) {
@@ -275,11 +278,8 @@ export function softwareJsonLd(lang: Locale, product: Product, name: string, pag
     description: product.description[lang],
     applicationCategory,
     operatingSystem,
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "TRY",
-    },
+    // Only claim "free" for products that are; VeriRound is sold to businesses (demo on request).
+    ...(paidProducts.has(product.slug) ? {} : { offers: { "@type": "Offer", price: "0", priceCurrency: "TRY" } }),
     url: product.links.web || canonicalUrl,
     ...(product.icon ? { image: `${siteUrl}${product.icon}` } : {}),
     publisher: { "@id": `${siteUrl}/#organization` },

@@ -146,6 +146,7 @@ const glows: Record<string, string> = {
   orpigo: "rgba(232,8,32,0.5)",
   "kisisel-qr": "rgba(248,208,8,0.45)",
   candemfit: "rgba(0,216,216,0.45)",
+  veriround: "rgba(18,183,106,0.45)",
 };
 
 export function ProductGrid({ lang, dict, detailed }: { lang: Locale; dict: Dictionary; detailed?: boolean }) {

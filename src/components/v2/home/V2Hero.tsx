@@ -41,9 +41,9 @@ export function V2Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
 
         {/* The shelf: our apps, each one a doorway into its room below. */}
         <nav aria-label={t.shelf}>
-          <ul className="grid grid-cols-2 gap-3 md:grid-cols-5 xl:grid-cols-2">
+          <ul className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-2">
             {shelf.map((p) => (
-              <li key={p.slug} className={p.status === "soon" ? "col-span-2 md:col-span-1 xl:col-span-2" : undefined}>
+              <li key={p.slug}>
                 {/* Icon above the name: the name gets the card's full width, so it never spills out. */}
                 <a
                   href={`#${p.slug}`}

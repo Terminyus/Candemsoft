@@ -222,6 +222,57 @@
     "_todo": "App Store linkini links.appStore alanına ekleyin. candemfit.com şu an 'yakında App Store & Google Play'de' diyor."
   },
   {
+    "slug": "veriround",
+    "name": "VeriRound",
+    "status": "live",
+    "platforms": [
+      "web"
+    ],
+    "icon": "/products/veriround.png",
+    "project": "veriround",
+    "tagline": {
+      "tr": "Her denetim turu veriye dönüşsün.",
+      "en": "Turn every audit round into data.",
+      "es": "Que cada ronda de auditoría se convierta en datos."
+    },
+    "description": {
+      "tr": "Şube denetimi ve müşteri geri bildirimi tek panelde. Denetim formlarını kendin kurar, müşterinin sesini QR ile alır, ziyaretleri planlar ve sonuçları izlersin. Denetçinin sahada kullanacağı mobil uygulama yakında.",
+      "en": "Branch audits and customer feedback in one panel. Build your own audit forms, collect customer feedback by QR code, plan visits and follow the results. The mobile app for auditors in the field is coming soon.",
+      "es": "Auditoría de sucursales y opiniones de clientes en un solo panel. Crea tus propios formularios, recoge la voz del cliente por QR, planifica visitas y sigue los resultados. La app móvil para auditores llegará pronto."
+    },
+    "features": {
+      "tr": [
+        "Sürükle-bırak denetim formu kurucu",
+        "QR ile üyeliksiz müşteri geri bildirimi",
+        "Ziyaret planlama ve günlük rota",
+        "A–F not dağılımı ve CSV raporları",
+        "Kanıt fotoğraflı düzeltici aksiyonlar",
+        "Şube ağacına göre rol ve yetki"
+      ],
+      "en": [
+        "Drag-and-drop audit form builder",
+        "QR customer feedback, no sign-up",
+        "Visit planning and daily route",
+        "A–F grade breakdown and CSV reports",
+        "Corrective actions with photo proof",
+        "Roles and permissions by branch"
+      ],
+      "es": [
+        "Creador de formularios de arrastrar y soltar",
+        "Opiniones por QR sin registro",
+        "Planificación de visitas y ruta diaria",
+        "Notas de la A a la F e informes CSV",
+        "Acciones correctivas con foto de prueba",
+        "Roles y permisos por sucursal"
+      ]
+    },
+    "links": {
+      "appStore": "",
+      "googlePlay": "",
+      "web": "https://veriround.com/"
+    }
+  },
+  {
     "slug": "candemkey",
     "name": "Candemkey",
     "status": "soon",

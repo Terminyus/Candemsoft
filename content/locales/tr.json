@@ -11,7 +11,7 @@
     "projectsTitle": "Web ve Mobil Yazılım Projelerimiz | Candemsoft",
     "projectsDescription": "Finanstan teknopark sistemlerine kadar başarıyla tamamladığımız web ve mobil projelerimizi inceleyin; yeni dijital projenizi birlikte başlatalım.",
     "productsTitle": "Kendi Mobil ve Web Ürünlerimiz | Candemsoft",
-    "productsDescription": "Orpigo, Kişisel QR, Seyyah, CandemFit ve Candemkey: Candemsoft ekibinin geliştirdiği yenilikçi mobil uygulamaları keşfedin ve hemen kullanın.",
+    "productsDescription": "Orpigo, Kişisel QR, Seyyah, CandemFit, VeriRound ve Candemkey: Candemsoft ekibinin geliştirdiği mobil ve web ürünlerini keşfedin, hemen kullanın.",
     "teamTitle": "Yazılım ve Tasarım Ekibimiz | Candemsoft",
     "teamDescription": "Web geliştiriciler, mobil mühendisler ve UI/UX tasarımcılardan oluşan dinamik Candemsoft ekibiyle tanışın; yeni dijital fikrinizi geliştirelim.",
     "blogTitle": "Yazılım ve Teknoloji Blogu | Candemsoft",
@@ -308,12 +308,12 @@
     "heroLine1": "Müşterilerimiz",
     "heroLine2": "için yazıyoruz.",
     "heroLine3": "Kendimiz için de.",
-    "heroLead": "Web siteleri, mobil uygulamalar ve yapay zekâ özellikleri geliştiriyoruz. Dört uygulamamız App Store ve Google Play'de, beşincisi yolda; aşağıda her biri kendi odasında.",
+    "heroLead": "Web siteleri, mobil uygulamalar ve yapay zekâ özellikleri geliştiriyoruz. Dört uygulamamız App Store ve Google Play'de, VeriRound web'de yayında, Candemkey yolda; aşağıda her biri kendi odasında.",
     "heroCta": "Projenizi anlatın",
     "heroSecondary": "Ürünlere in",
     "shelf": "Raf",
     "roomsKicker": "Ürün bölümleri",
-    "roomsTitle": "Dört uygulama, dört bölüm.",
+    "roomsTitle": "Altı ürün, altı bölüm.",
     "roomsLead": "Her ürünün kendi rengi, kendi sesi var. Burada da öyle.",
     "roomEnter": "Bölüme git",
     "sample": "örnek",
@@ -499,7 +499,31 @@
       ]
     ],
     "keyLayouts": "Türkçe Q · English · Español",
-    "keySoonStores": "App Store ve Google Play: yakında"
+    "keySoonStores": "App Store ve Google Play: yakında",
+    "veriPanel": "Denetim özeti",
+    "veriRows": [
+      [
+        "Kadıköy şubesi",
+        "A",
+        "94"
+      ],
+      [
+        "Ankara şubesi",
+        "B",
+        "83"
+      ],
+      [
+        "İzmir şubesi",
+        "D",
+        "61"
+      ]
+    ],
+    "veriScore": "puan",
+    "veriAction": "Düzeltici aksiyon",
+    "veriActionText": "Soğuk dolap sıcaklığı yüksek · İzmir · kanıt fotoğrafı bekleniyor",
+    "veriQr": "QR geri bildirim",
+    "veriQrText": "Üyelik yok, uygulama yok: okut, puanla, gönder.",
+    "veriStars": "5 üzerinden 4 yıldız"
   },
   "v3": {
     "metaTitle": "Candemsoft Gazetesi",
@@ -509,7 +533,7 @@
     "price": "Ücretsiz",
     "edition": "Baskı",
     "leadKicker": "Manşet",
-    "leadTitle": "Dört uygulama yayında, beşincisi yolda.",
+    "leadTitle": "Beş ürün yayında, altıncısı yolda.",
     "leadDeck": "İstanbul'daki yazılım ekibi Candemsoft, müşteri işlerinin yanında kendi ürünlerini de App Store ve Google Play'e çıkarıyor.",
     "leadByline": "Candemsoft · İstanbul",
     "photoCaption": "{name}, canlı sitesinden bir görünüm.",
@@ -566,7 +590,7 @@
     "colDomain": "Alan adı",
     "colType": "Tür",
     "productsTitle": "Kendi ürünlerimiz.",
-    "productsLead": "Dört uygulama mağazalarda, biri yolda. Kartları fareyle çevirin.",
+    "productsLead": "Dört uygulama mağazalarda, VeriRound web'de, Candemkey yolda. Kartları fareyle çevirin.",
     "modulesTitle": "Hizmetler, modül modül.",
     "ctaPrompt": "yeni-proje başlat",
     "ctaTitle": "Sıradaki commit sizin projeniz olsun.",

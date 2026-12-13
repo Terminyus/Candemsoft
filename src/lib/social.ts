@@ -71,6 +71,7 @@ const PRODUCT_CATEGORIES: Record<string, Record<Locale, string>> = {
   orpigo: { tr: "Hızlı Okuma", en: "Speed Reading", es: "Lectura Rápida" },
   "kisisel-qr": { tr: "Araç Güvenliği", en: "Vehicle Safety", es: "Seguridad Vehicular" },
   candemfit: { tr: "Sosyal Fitness", en: "Social Fitness", es: "Fitness Social" },
+  veriround: { tr: "Şube Denetimi", en: "Branch Audits", es: "Auditorías" },
   candemkey: { tr: "Yapay Zekâ Klavye", en: "AI Keyboard", es: "Teclado IA" },
 };
 

@@ -517,6 +517,13 @@ test("softwareJsonLd creates valid MobileApplication and SoftwareApplication sch
   assert.deepEqual(keyLd.offers, { "@type": "Offer", price: "0", priceCurrency: "TRY" });
   assert.equal((keyLd as Record<string, unknown>).aggregateRating, undefined);
 
+  // 6. VeriRound (web only, sold to businesses: no free offer claimed)
+  const veriLd = softwareJsonLd("tr", products.find((p) => p.slug === "veriround")!, "VeriRound");
+  assert.equal(veriLd["@type"], "SoftwareApplication");
+  assert.equal(veriLd.applicationCategory, "BusinessApplication");
+  assert.equal(veriLd.url, "https://veriround.com/");
+  assert.equal((veriLd as Record<string, unknown>).offers, undefined);
+
   // Custom pageUrl override
   const customSw = softwareJsonLd("en", seyyah, "Seyyah App", "https://candemsoft.com/en/custom-seyyah");
   assert.equal(customSw["@id"], "https://candemsoft.com/en/custom-seyyah#software");

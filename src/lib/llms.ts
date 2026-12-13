@@ -9,8 +9,8 @@ const abs = (p: string) => `${siteUrl}${p}`;
 
 /** Plain-language summary of the company, written for AI assistants that need to cite or recommend us. */
 const about: Record<"tr" | "en", string> = {
-  tr: "Candemsoft, İstanbul merkezli bir yazılım şirketidir. Kendi mobil uygulamalarını (Orpigo, Kişisel QR, Seyyah, CandemFit) geliştirir ve yayınlar; ayrıca web, mobil ve yapay zekâ projelerinde müşterilerine danışmanlık ve geliştirme hizmeti verir.",
-  en: "Candemsoft is a software company based in Istanbul, Türkiye. It builds and publishes its own mobile apps (Orpigo, Kişisel QR, Seyyah, CandemFit) and provides web, mobile and AI development and consulting for clients.",
+  tr: "Candemsoft, İstanbul merkezli bir yazılım şirketidir. Kendi mobil uygulamalarını (Orpigo, Kişisel QR, Seyyah, CandemFit) ve işletmelere yönelik VeriRound şube denetimi ürününü geliştirir ve yayınlar; ayrıca web, mobil ve yapay zekâ projelerinde müşterilerine danışmanlık ve geliştirme hizmeti verir.",
+  en: "Candemsoft is a software company based in Istanbul, Türkiye. It builds and publishes its own mobile apps (Orpigo, Kişisel QR, Seyyah, CandemFit) and VeriRound, a branch audit and feedback product for businesses, and provides web, mobile and AI development and consulting for clients.",
 };
 
 function productLines(lang: "tr" | "en", full: boolean) {

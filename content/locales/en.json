@@ -11,7 +11,7 @@
     "projectsTitle": "Our Web & Mobile Software Projects | Candemsoft",
     "projectsDescription": "Explore our portfolio of finance platforms, enterprise software, support tools and mobile apps. Discover our work and collaborate with us now.",
     "productsTitle": "Our Mobile & Web Software Products | Candemsoft",
-    "productsDescription": "Discover Orpigo, Kişisel QR, Seyyah, CandemFit and Candemkey: innovative digital products built by Candemsoft. Explore features and try them now.",
+    "productsDescription": "Discover Orpigo, Kişisel QR, Seyyah, CandemFit, VeriRound and Candemkey: digital products built by Candemsoft. Explore features and try them now.",
     "teamTitle": "Our Software & Design Team | Candemsoft",
     "teamDescription": "Meet the talented developers, mobile engineers and product designers behind Candemsoft. Partner with our engineering team on your next digital app.",
     "blogTitle": "Software & Technology Blog | Candemsoft",
@@ -231,7 +231,7 @@
   "productsPage": {
     "label": "Products",
     "title": "Our own products.",
-    "lead": "Alongside client work, we build our own apps. Four are live, one is on the way.",
+    "lead": "Alongside client work, we build our own apps. Five are live, one is on the way.",
     "appStore": "Download on the App Store",
     "googlePlay": "Get it on Google Play",
     "web": "Visit site",
@@ -308,12 +308,12 @@
     "heroLine1": "We build",
     "heroLine2": "for clients.",
     "heroLine3": "And for ourselves.",
-    "heroLead": "Websites, mobile apps and AI features. Four of our own apps are on the App Store and Google Play and a fifth is on its way; below, each one has a room of its own.",
+    "heroLead": "Websites, mobile apps and AI features. Four of our apps are on the App Store and Google Play, VeriRound is live on the web and Candemkey is on its way; below, each one has a room of its own.",
     "heroCta": "Tell us about your project",
     "heroSecondary": "Go to the products",
     "shelf": "Shelf",
     "roomsKicker": "Product sections",
-    "roomsTitle": "Four apps, four sections.",
+    "roomsTitle": "Six products, six sections.",
     "roomsLead": "Every product has its own colours and its own voice. So it does here.",
     "roomEnter": "Go to section",
     "sample": "sample",
@@ -499,7 +499,31 @@
       ]
     ],
     "keyLayouts": "Turkish Q · English · Español",
-    "keySoonStores": "App Store and Google Play: coming soon"
+    "keySoonStores": "App Store and Google Play: coming soon",
+    "veriPanel": "Audit summary",
+    "veriRows": [
+      [
+        "Kadıköy branch",
+        "A",
+        "94"
+      ],
+      [
+        "Ankara branch",
+        "B",
+        "83"
+      ],
+      [
+        "İzmir branch",
+        "D",
+        "61"
+      ]
+    ],
+    "veriScore": "score",
+    "veriAction": "Corrective action",
+    "veriActionText": "Cold cabinet temperature too high · İzmir · waiting for photo proof",
+    "veriQr": "QR feedback",
+    "veriQrText": "No sign-up, no app: scan, rate, send.",
+    "veriStars": "4 out of 5 stars"
   },
   "v3": {
     "metaTitle": "The Candemsoft Gazette",
@@ -509,7 +533,7 @@
     "price": "Free",
     "edition": "Edition",
     "leadKicker": "Lead story",
-    "leadTitle": "Four apps live, a fifth on the way.",
+    "leadTitle": "Five products live, a sixth on the way.",
     "leadDeck": "Istanbul software team Candemsoft ships its own products to the App Store and Google Play alongside its client work.",
     "leadByline": "Candemsoft · Istanbul",
     "photoCaption": "{name}, as seen on its live site.",
@@ -566,7 +590,7 @@
     "colDomain": "Domain",
     "colType": "Type",
     "productsTitle": "Our own products.",
-    "productsLead": "Four apps in the stores, one on the way. Tilt the cards with your mouse.",
+    "productsLead": "Four apps in the stores, VeriRound on the web, Candemkey on the way. Tilt the cards with your mouse.",
     "modulesTitle": "Services, module by module.",
     "ctaPrompt": "start new-project",
     "ctaTitle": "Make your project our next commit.",

@@ -12,7 +12,7 @@ import { ServiceIcon } from "../Icons";
 import { v5Href } from "../nav";
 import { ProductTabs, type TabProduct } from "./ProductTabs";
 
-const brand: Record<string, string> = { seyyah: "#0068c8", orpigo: "#e80820", "kisisel-qr": "#c9a400", candemfit: "#00a0b8", candemkey: "#f85404" };
+const brand: Record<string, string> = { seyyah: "#0068c8", orpigo: "#e80820", "kisisel-qr": "#c9a400", candemfit: "#00a0b8", candemkey: "#f85404", veriround: "#067647" };
 
 export function Head({ kicker, title, lead, id, center }: { kicker: string; title: string; lead?: string; id: string; center?: boolean }) {
   return (

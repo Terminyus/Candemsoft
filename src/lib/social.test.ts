@@ -104,7 +104,7 @@ test("5. Uydurma Link Koruması: Tüm aktif URL'ler site.json veya products.json
 test("6. getMissingSocialReport: Eksik ve boş bırakılan sosyal medya kanallarının tespiti", () => {
   const report = getMissingSocialReport(site, products);
   assert.ok(Array.isArray(report));
-  assert.equal(report.length, 6, "1 şirket + 5 ürün toplam 6 rapor satırı olmalı");
+  assert.equal(report.length, 7, "1 şirket + 6 ürün toplam 7 rapor satırı olmalı");
 
   const candemfitReport = report.find((r) => r.entity === "CandemFit");
   assert.ok(candemfitReport, "CandemFit raporda yer almalı");

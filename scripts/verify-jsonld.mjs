@@ -40,7 +40,7 @@ const PAGE_RULES = [
   { pattern: /^(?:v2\/)?[a-z]{2}\/hizmetler\/[^/]+\/index\.html$/, name: "Hizmet Detay", requiredTypes: ["Service", "FAQPage", "BreadcrumbList"] },
   { pattern: /^(?:v2\/)?[a-z]{2}\/araclar\/[^/]+\/index\.html$/, name: "Araç Detay", requiredTypes: ["WebApplication", "FAQPage", "BreadcrumbList"] },
   { pattern: /^(?:v2\/)?[a-z]{2}\/blog\/[^/]+\/index\.html$/, name: "Blog Detay", requiredTypes: ["BlogPosting", "BreadcrumbList"] },
-  { pattern: /^(?:v2\/)?[a-z]{2}\/projeler\/(?:orpigo|kisisel-qr|seyyah|candemfit|candemkey)\/index\.html$/, name: "Ürün Proje Detay", requiredTypes: ["MobileApplication|SoftwareApplication", "BreadcrumbList"] },
+  { pattern: /^(?:v2\/)?[a-z]{2}\/projeler\/(?:orpigo|kisisel-qr|seyyah|candemfit|candemkey|veriround)\/index\.html$/, name: "Ürün Proje Detay", requiredTypes: ["MobileApplication|SoftwareApplication", "BreadcrumbList"] },
   { pattern: /^(?:v2\/)?[a-z]{2}\/projeler\/[^/]+\/index\.html$/, name: "Proje Detay", requiredTypes: ["BreadcrumbList"] },
   { pattern: /^(?:v2\/)?[a-z]{2}\/hakkimizda\/index\.html$/, name: "Hakkımızda", requiredTypes: ["BreadcrumbList"] },
   { pattern: /^(?:v2\/)?[a-z]{2}\/hizmetler\/index\.html$/, name: "Hizmetler Hub", requiredTypes: ["BreadcrumbList"] },
@@ -122,7 +122,10 @@ function validateEntity(entity, relPath) {
     if (!entity.description) errors.push(`${relPath}: ${type} missing description`);
     if (!entity.applicationCategory) errors.push(`${relPath}: ${type} missing applicationCategory`);
     if (!entity.operatingSystem) errors.push(`${relPath}: ${type} missing operatingSystem`);
-    if (!entity.offers || typeof entity.offers !== "object") {
+    // VeriRound is sold to businesses with no public price, so it claims no offer.
+    if (!entity.offers && entity.name === "VeriRound") {
+      // nothing to check
+    } else if (!entity.offers || typeof entity.offers !== "object") {
       errors.push(`${relPath}: ${type} missing offers`);
     } else if (entity.offers.price === undefined || !entity.offers.priceCurrency) {
       errors.push(`${relPath}: ${type} offers missing price or priceCurrency`);

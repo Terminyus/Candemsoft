@@ -11,7 +11,7 @@
     "projectsTitle": "Proyectos de Software Web y Móvil | Candemsoft",
     "projectsDescription": "Explore nuestro portafolio de proyectos en plataformas financieras, sistemas de soporte y aplicaciones móviles. Conozca nuestros casos de éxito.",
     "productsTitle": "Nuestros Productos Web y Móviles | Candemsoft",
-    "productsDescription": "Descubra Orpigo, Kişisel QR, Seyyah, CandemFit y Candemkey: aplicaciones móviles y web creadas por Candemsoft. Conozca sus funciones y pruébelas.",
+    "productsDescription": "Descubra Orpigo, Kişisel QR, Seyyah, CandemFit, VeriRound y Candemkey: productos móviles y web de Candemsoft. Conozca sus funciones y pruébelos.",
     "teamTitle": "Equipo de Software y Diseño | Candemsoft",
     "teamDescription": "Conozca a los ingenieros de software, desarrolladores móviles y diseñadores de Candemsoft. Descubra nuestro equipo y construyamos su proyecto.",
     "blogTitle": "Blog de Software y Tecnología | Candemsoft",
@@ -231,7 +231,7 @@
   "productsPage": {
     "label": "Productos",
     "title": "Nuestros productos.",
-    "lead": "Además del trabajo para clientes, creamos nuestras propias apps. Cuatro están disponibles y una está en camino.",
+    "lead": "Además del trabajo para clientes, creamos nuestras propias apps. Cinco están disponibles y una está en camino.",
     "appStore": "Descargar en App Store",
     "googlePlay": "Disponible en Google Play",
     "web": "Visitar el sitio",
@@ -308,12 +308,12 @@
     "heroLine1": "Creamos",
     "heroLine2": "para clientes.",
     "heroLine3": "Y para nosotros.",
-    "heroLead": "Sitios web, apps móviles y funciones de IA. Cuatro de nuestras apps están en App Store y Google Play y la quinta está en camino; abajo, cada una tiene su propia sala.",
+    "heroLead": "Sitios web, apps móviles y funciones de IA. Cuatro de nuestras apps están en App Store y Google Play, VeriRound ya está en la web y Candemkey está en camino; abajo, cada una tiene su propia sala.",
     "heroCta": "Cuéntanos tu proyecto",
     "heroSecondary": "Ir a los productos",
     "shelf": "Estante",
     "roomsKicker": "Secciones de producto",
-    "roomsTitle": "Cuatro apps, cuatro secciones.",
+    "roomsTitle": "Seis productos, seis secciones.",
     "roomsLead": "Cada producto tiene sus colores y su voz. Aquí también.",
     "roomEnter": "Ir a la sección",
     "sample": "ejemplo",
@@ -499,7 +499,31 @@
       ]
     ],
     "keyLayouts": "Turco Q · English · Español",
-    "keySoonStores": "App Store y Google Play: próximamente"
+    "keySoonStores": "App Store y Google Play: próximamente",
+    "veriPanel": "Resumen de auditoría",
+    "veriRows": [
+      [
+        "Sucursal Kadıköy",
+        "A",
+        "94"
+      ],
+      [
+        "Sucursal Ankara",
+        "B",
+        "83"
+      ],
+      [
+        "Sucursal Esmirna",
+        "D",
+        "61"
+      ]
+    ],
+    "veriScore": "puntos",
+    "veriAction": "Acción correctiva",
+    "veriActionText": "Temperatura alta en la cámara fría · Esmirna · falta la foto de prueba",
+    "veriQr": "Opinión por QR",
+    "veriQrText": "Sin registro ni app: escanea, puntúa y envía.",
+    "veriStars": "4 de 5 estrellas"
   },
   "v3": {
     "metaTitle": "La Gaceta de Candemsoft",
@@ -509,7 +533,7 @@
     "price": "Gratis",
     "edition": "Edición",
     "leadKicker": "Portada",
-    "leadTitle": "Cuatro apps en línea, una quinta en camino.",
+    "leadTitle": "Cinco productos en línea, un sexto en camino.",
     "leadDeck": "El equipo de software Candemsoft, de Estambul, publica sus propios productos en App Store y Google Play además de su trabajo para clientes.",
     "leadByline": "Candemsoft · Estambul",
     "photoCaption": "{name}, tal como se ve en su sitio.",
@@ -566,7 +590,7 @@
     "colDomain": "Dominio",
     "colType": "Tipo",
     "productsTitle": "Nuestros productos.",
-    "productsLead": "Cuatro apps en las tiendas, una en camino. Inclina las tarjetas con el ratón.",
+    "productsLead": "Cuatro apps en las tiendas, VeriRound en la web y Candemkey en camino. Inclina las tarjetas con el ratón.",
     "modulesTitle": "Servicios, módulo a módulo.",
     "ctaPrompt": "iniciar nuevo-proyecto",
     "ctaTitle": "Que tu proyecto sea nuestro próximo commit.",
