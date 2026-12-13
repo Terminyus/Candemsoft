@@ -16,6 +16,7 @@ export type RoomTheme = {
   rule: string; // list dividers
   bullet: string;
   muted: string;
+  icon?: string; // overrides the white tile behind a full-bleed icon
 };
 
 const platformName = { ios: "iOS", android: "Android", web: "Web" } as const;
@@ -138,7 +139,7 @@ export function RoomInfo({
   return (
     <div className="@container flex min-w-0 flex-col gap-6">
       <div className="flex items-center gap-5">
-        <RoomIcon product={product} />
+        <RoomIcon product={product} className={theme.icon} />
         <div>
           <p className={cn("font-mono text-mono-sm", theme.kicker)}>
             {String(index).padStart(2, "0")} /{" "}

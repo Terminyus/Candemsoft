@@ -11,6 +11,7 @@ const theme: RoomTheme = {
   rule: "border-white/15",
   bullet: "text-[#4ade9b]",
   muted: "text-white/80",
+  icon: "bg-[#14181f]!",
 };
 
 export function VeriRoundRoom({ product, lang, dict, index, level = 3 }: { product: Product; lang: Locale; dict: Dictionary; index: number; level?: 2 | 3 }) {
