@@ -231,7 +231,7 @@
   "productsPage": {
     "label": "Productos",
     "title": "Nuestros productos.",
-    "lead": "Además del trabajo para clientes, creamos nuestras propias apps. Cinco están disponibles y una está en camino.",
+    "lead": "Además del trabajo para clientes, creamos nuestras propias apps. Seis están disponibles.",
     "appStore": "Descargar en App Store",
     "googlePlay": "Disponible en Google Play",
     "web": "Visitar el sitio",
@@ -308,7 +308,7 @@
     "heroLine1": "Creamos",
     "heroLine2": "para clientes.",
     "heroLine3": "Y para nosotros.",
-    "heroLead": "Sitios web, apps móviles y funciones de IA. Cuatro de nuestras apps están en App Store y Google Play, VeriRound ya está en la web y Candemkey está en camino; abajo, cada una tiene su propia sala.",
+    "heroLead": "Sitios web, apps móviles y funciones de IA. Cuatro de nuestras apps están en App Store, dos de ellas también en Google Play, y VeriRound ya está en la web; abajo, cada una tiene su propia sala.",
     "heroCta": "Cuéntanos tu proyecto",
     "heroSecondary": "Ir a los productos",
     "shelf": "Estante",
@@ -354,7 +354,7 @@
     "seyyahStickers": "la pegatina es tuya",
     "seyyahArt": "Un cuaderno de Seyyah: la ruta de un día, un sello de verificación GPS, un dibujo a lápiz de la Torre de Gálata y pegatinas coleccionadas",
     "keyKicker": "Teclado turco con IA",
-    "keyStores": "Próximamente en las tiendas",
+    "keyStores": "Disponible en App Store",
     "keyBefore": "Antes",
     "keyAfter": "Después",
     "keyActions": "Elige una acción de IA",
@@ -499,7 +499,7 @@
       ]
     ],
     "keyLayouts": "Turco Q · English · Español",
-    "keySoonStores": "App Store y Google Play: próximamente",
+    "keySoonStores": "Disponible en App Store, Google Play: próximamente",
     "veriPanel": "Resumen de auditoría",
     "veriRows": [
       [
@@ -533,7 +533,7 @@
     "price": "Gratis",
     "edition": "Edición",
     "leadKicker": "Portada",
-    "leadTitle": "Cinco productos en línea, un sexto en camino.",
+    "leadTitle": "Seis productos en línea.",
     "leadDeck": "El equipo de software Candemsoft, de Estambul, publica sus propios productos en App Store y Google Play además de su trabajo para clientes.",
     "leadByline": "Candemsoft · Estambul",
     "photoCaption": "{name}, tal como se ve en su sitio.",
@@ -590,7 +590,7 @@
     "colDomain": "Dominio",
     "colType": "Tipo",
     "productsTitle": "Nuestros productos.",
-    "productsLead": "Cuatro apps en las tiendas, VeriRound en la web y Candemkey en camino. Inclina las tarjetas con el ratón.",
+    "productsLead": "Cuatro apps en App Store y VeriRound en la web. Inclina las tarjetas con el ratón.",
     "modulesTitle": "Servicios, módulo a módulo.",
     "ctaPrompt": "iniciar nuevo-proyecto",
     "ctaTitle": "Que tu proyecto sea nuestro próximo commit.",

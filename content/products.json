@@ -275,8 +275,11 @@
   {
     "slug": "candemkey",
     "name": "Candemkey",
-    "status": "soon",
-    "platforms": [],
+    "status": "live",
+    "platforms": [
+      "ios",
+      "web"
+    ],
     "icon": "/products/candemkey.png",
     "tagline": {
       "tr": "Yazdığın her yerde, yapay zekâ bir tuş uzakta.",
@@ -284,9 +287,9 @@
       "es": "Escribas donde escribas, la IA está a una tecla."
     },
     "description": {
-      "tr": "Yazdığın her yerde çalışan Türkçe yapay zekâ klavyesi. Yazım düzeltme, resmî mesaj, ton değiştirme ve çeviri doğrudan klavyede. iOS ve Android için yakında.",
-      "en": "A Turkish-first AI keyboard that works wherever you type. Fix grammar, write formal messages, change the tone and translate, right from the keyboard. Coming soon to iOS and Android.",
-      "es": "Un teclado con IA que funciona dondequiera que escribas. Corrección de texto, mensajes formales, cambio de tono y traducción desde el teclado. Próximamente en iOS y Android."
+      "tr": "Yazdığın her yerde çalışan Türkçe yapay zekâ klavyesi. Yazım düzeltme, resmî mesaj, ton değiştirme ve çeviri doğrudan klavyede. iOS'ta yayında, Android sürümü yolda.",
+      "en": "A Turkish-first AI keyboard that works wherever you type. Fix grammar, write formal messages, change the tone and translate, right from the keyboard. Live on iOS, Android on the way.",
+      "es": "Un teclado con IA que funciona dondequiera que escribas. Corrección de texto, mensajes formales, cambio de tono y traducción desde el teclado. Disponible en iOS; Android, en camino."
     },
     "features": {
       "tr": [
@@ -312,9 +315,10 @@
       ]
     },
     "links": {
-      "appStore": "",
+      "appStore": "https://apps.apple.com/tr/app/candemkey-ai-keyboard/id6816452019",
       "googlePlay": "",
       "web": "https://candemkey.com"
-    }
+    },
+    "androidSoon": true
   }
 ]

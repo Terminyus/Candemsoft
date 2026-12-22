@@ -231,7 +231,7 @@
   "productsPage": {
     "label": "Ürünler",
     "title": "Kendi ürünlerimiz.",
-    "lead": "Müşteri işlerinin yanında kendi uygulamalarımızı da geliştiriyoruz. Dördü yayında, biri yolda.",
+    "lead": "Müşteri işlerinin yanında kendi uygulamalarımızı da geliştiriyoruz. Altısı yayında.",
     "appStore": "App Store'da indir",
     "googlePlay": "Google Play'de indir",
     "web": "Siteye git",
@@ -308,7 +308,7 @@
     "heroLine1": "Müşterilerimiz",
     "heroLine2": "için yazıyoruz.",
     "heroLine3": "Kendimiz için de.",
-    "heroLead": "Web siteleri, mobil uygulamalar ve yapay zekâ özellikleri geliştiriyoruz. Dört uygulamamız App Store ve Google Play'de, VeriRound web'de yayında, Candemkey yolda; aşağıda her biri kendi odasında.",
+    "heroLead": "Web siteleri, mobil uygulamalar ve yapay zekâ özellikleri geliştiriyoruz. Dört uygulamamız App Store'da, ikisi Google Play'de de; VeriRound web'de yayında. Aşağıda her biri kendi odasında.",
     "heroCta": "Projenizi anlatın",
     "heroSecondary": "Ürünlere in",
     "shelf": "Raf",
@@ -354,7 +354,7 @@
     "seyyahStickers": "etiket senin",
     "seyyahArt": "Seyyah defteri: bir günlük rota, GPS onay damgası, Galata Kulesi'nin karakalem çizimi ve toplanan etiketler",
     "keyKicker": "Türkçe yapay zekâ klavyesi",
-    "keyStores": "Mağazalarda yakında",
+    "keyStores": "App Store'da yayında",
     "keyBefore": "Önce",
     "keyAfter": "Sonra",
     "keyActions": "AI aksiyonu seçin",
@@ -499,7 +499,7 @@
       ]
     ],
     "keyLayouts": "Türkçe Q · English · Español",
-    "keySoonStores": "App Store ve Google Play: yakında",
+    "keySoonStores": "App Store'da yayında, Google Play: yakında",
     "veriPanel": "Denetim özeti",
     "veriRows": [
       [
@@ -533,7 +533,7 @@
     "price": "Ücretsiz",
     "edition": "Baskı",
     "leadKicker": "Manşet",
-    "leadTitle": "Beş ürün yayında, altıncısı yolda.",
+    "leadTitle": "Altı ürünümüz yayında.",
     "leadDeck": "İstanbul'daki yazılım ekibi Candemsoft, müşteri işlerinin yanında kendi ürünlerini de App Store ve Google Play'e çıkarıyor.",
     "leadByline": "Candemsoft · İstanbul",
     "photoCaption": "{name}, canlı sitesinden bir görünüm.",
@@ -590,7 +590,7 @@
     "colDomain": "Alan adı",
     "colType": "Tür",
     "productsTitle": "Kendi ürünlerimiz.",
-    "productsLead": "Dört uygulama mağazalarda, VeriRound web'de, Candemkey yolda. Kartları fareyle çevirin.",
+    "productsLead": "Dört uygulama App Store'da, VeriRound web'de. Kartları fareyle çevirin.",
     "modulesTitle": "Hizmetler, modül modül.",
     "ctaPrompt": "yeni-proje başlat",
     "ctaTitle": "Sıradaki commit sizin projeniz olsun.",

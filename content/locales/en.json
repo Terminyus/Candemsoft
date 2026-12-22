@@ -231,7 +231,7 @@
   "productsPage": {
     "label": "Products",
     "title": "Our own products.",
-    "lead": "Alongside client work, we build our own apps. Five are live, one is on the way.",
+    "lead": "Alongside client work, we build our own apps. Six are live.",
     "appStore": "Download on the App Store",
     "googlePlay": "Get it on Google Play",
     "web": "Visit site",
@@ -308,7 +308,7 @@
     "heroLine1": "We build",
     "heroLine2": "for clients.",
     "heroLine3": "And for ourselves.",
-    "heroLead": "Websites, mobile apps and AI features. Four of our apps are on the App Store and Google Play, VeriRound is live on the web and Candemkey is on its way; below, each one has a room of its own.",
+    "heroLead": "Websites, mobile apps and AI features. Four of our apps are on the App Store, two of them on Google Play too, and VeriRound is live on the web; below, each one has a room of its own.",
     "heroCta": "Tell us about your project",
     "heroSecondary": "Go to the products",
     "shelf": "Shelf",
@@ -354,7 +354,7 @@
     "seyyahStickers": "the sticker's yours",
     "seyyahArt": "A Seyyah notebook: a day's route, a GPS check stamp, a pencil drawing of Galata Tower and collected stickers",
     "keyKicker": "Turkish AI keyboard",
-    "keyStores": "Coming soon to the stores",
+    "keyStores": "Live on the App Store",
     "keyBefore": "Before",
     "keyAfter": "After",
     "keyActions": "Pick an AI action",
@@ -499,7 +499,7 @@
       ]
     ],
     "keyLayouts": "Turkish Q · English · Español",
-    "keySoonStores": "App Store and Google Play: coming soon",
+    "keySoonStores": "Live on the App Store, Google Play: coming soon",
     "veriPanel": "Audit summary",
     "veriRows": [
       [
@@ -533,7 +533,7 @@
     "price": "Free",
     "edition": "Edition",
     "leadKicker": "Lead story",
-    "leadTitle": "Five products live, a sixth on the way.",
+    "leadTitle": "Six products live.",
     "leadDeck": "Istanbul software team Candemsoft ships its own products to the App Store and Google Play alongside its client work.",
     "leadByline": "Candemsoft · Istanbul",
     "photoCaption": "{name}, as seen on its live site.",
@@ -590,7 +590,7 @@
     "colDomain": "Domain",
     "colType": "Type",
     "productsTitle": "Our own products.",
-    "productsLead": "Four apps in the stores, VeriRound on the web, Candemkey on the way. Tilt the cards with your mouse.",
+    "productsLead": "Four apps on the App Store, VeriRound on the web. Tilt the cards with your mouse.",
     "modulesTitle": "Services, module by module.",
     "ctaPrompt": "start new-project",
     "ctaTitle": "Make your project our next commit.",

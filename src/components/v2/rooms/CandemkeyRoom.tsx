@@ -77,22 +77,6 @@ export function CandemkeyRoom({
               </>
             )
           }
-          extra={
-            <p className="flex flex-wrap items-center gap-2 text-sm text-ck-muted">
-              <span className="sr-only">{t.keyStores}:</span>
-              {["App Store", "Google Play"].map((s) => (
-                <span
-                  key={s}
-                  className="inline-flex items-center gap-2 rounded-full border border-ck-line px-3 py-1 text-ck-text"
-                >
-                  {s}
-                  <span className="rounded-full bg-ck-violet/30 px-2 py-0.5 font-mono text-[0.65rem] uppercase">
-                    {dict.common.comingSoon}
-                  </span>
-                </span>
-              ))}
-            </p>
-          }
         />
         <div className="min-w-0">
           <KeyDemo

@@ -509,11 +509,11 @@ test("softwareJsonLd creates valid MobileApplication and SoftwareApplication sch
   assert.deepEqual(fitLd.offers, { "@type": "Offer", price: "0", priceCurrency: "TRY" });
   assert.equal((fitLd as Record<string, unknown>).aggregateRating, undefined);
 
-  // 5. Candemkey (SoftwareApplication, Utilities, platforms: [])
+  // 5. Candemkey (iOS'ta yayında, Android yolda)
   const keyLd = softwareJsonLd("tr", candemkey, candemkey.name);
-  assert.equal(keyLd["@type"], "SoftwareApplication");
+  assert.equal(keyLd["@type"], "MobileApplication");
   assert.equal(keyLd.applicationCategory, "UtilitiesApplication");
-  assert.equal(keyLd.operatingSystem, "All");
+  assert.equal(keyLd.operatingSystem, "iOS, Web Browser");
   assert.deepEqual(keyLd.offers, { "@type": "Offer", price: "0", priceCurrency: "TRY" });
   assert.equal((keyLd as Record<string, unknown>).aggregateRating, undefined);
 
