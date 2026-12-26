@@ -51,7 +51,7 @@ export default async function Page({ params }: PageProps<"/v3/[lang]/iletisim">)
             </div>
           </dl>
         </aside>
-        <ContactForm labels={t.form} locale={lang} email={contact.email} privacyHref={v3Href(lang, "privacy")} />
+        <ContactForm labels={t.form} locale={lang} privacyHref={v3Href(lang, "privacy")} />
       </div>
     </>
   );

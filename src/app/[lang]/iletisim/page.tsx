@@ -59,7 +59,7 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/iletisi
             </dl>
           </aside>
           <div className="col-span-full lg:col-span-7 lg:col-start-6">
-            <ContactForm labels={t.form} locale={lang} email={contact.email} privacyHref={href(lang, "privacy")} />
+            <ContactForm labels={t.form} locale={lang} privacyHref={href(lang, "privacy")} />
           </div>
         </div>
       </section>

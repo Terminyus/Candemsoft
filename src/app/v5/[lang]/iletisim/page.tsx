@@ -45,7 +45,7 @@ export default async function Page({ params }: PageProps<"/v5/[lang]/iletisim">)
           </dl>
         </aside>
         <div className="rounded-2xl border border-corp-line p-6 sm:p-8">
-          <ContactForm labels={t.form} locale={lang} email={contact.email} privacyHref={v5Href(lang, "privacy")} />
+          <ContactForm labels={t.form} locale={lang} privacyHref={v5Href(lang, "privacy")} />
         </div>
       </div>
     </>

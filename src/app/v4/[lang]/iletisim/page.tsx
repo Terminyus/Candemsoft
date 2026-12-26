@@ -29,7 +29,7 @@ export default async function Page({ params }: PageProps<"/v4/[lang]/iletisim">)
         </pre>
         {/* The shared form is styled for light surfaces: give it a light card here. */}
         <div className="rounded-xl bg-paper-100 p-6 text-ink-950 sm:p-8">
-          <ContactForm labels={t.form} locale={lang} email={contact.email} privacyHref={v4Href(lang, "privacy")} />
+          <ContactForm labels={t.form} locale={lang} privacyHref={v4Href(lang, "privacy")} />
         </div>
       </div>
     </>

@@ -20,7 +20,6 @@ type Labels = {
   submit: string;
   sending: string;
   success: string;
-  mailtoFallback: string;
   error: string;
   errors: { name: string; email: string; message: string; consent: string };
 };
@@ -28,10 +27,10 @@ type Labels = {
 type Errors = Partial<Record<"name" | "email" | "message" | "consent", string>>;
 const MAX = 1000;
 
-export function ContactForm({ labels, locale, email, privacyHref }: { labels: Labels; locale: string; email: string; privacyHref: string }) {
+export function ContactForm({ labels, locale, privacyHref }: { labels: Labels; locale: string; privacyHref: string }) {
   const [errors, setErrors] = useState<Errors>({});
   const [length, setLength] = useState(0);
-  const [state, setState] = useState<"idle" | "sending" | "sent" | "mailto" | "error">("idle");
+  const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const formRef = useRef<HTMLFormElement>(null);
 
   function validate(data: FormData): Errors {
@@ -64,7 +63,6 @@ export function ContactForm({ labels, locale, email, privacyHref }: { labels: La
         message: String(data.get("message")).trim(),
         locale,
       },
-      email,
     );
     setState(result.status);
     if (result.status === "sent") {
@@ -139,7 +137,6 @@ export function ContactForm({ labels, locale, email, privacyHref }: { labels: La
         </Button>
         <p role="status" className="text-stone-600">
           {state === "sent" && labels.success}
-          {state === "mailto" && labels.mailtoFallback}
           {state === "error" && <span className="text-ember">{labels.error}</span>}
         </p>
       </div>

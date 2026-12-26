@@ -281,7 +281,6 @@
       "submit": "Gönder",
       "sending": "Gönderiliyor…",
       "success": "Mesajınız alındı. Teşekkürler.",
-      "mailtoFallback": "E-posta uygulamanız açıldı. Mesajı oradan gönderebilirsiniz.",
       "error": "Gönderilemedi. Lütfen info@candemsoft.com adresine doğrudan yazın.",
       "errors": {
         "name": "Adınızı yazın.",

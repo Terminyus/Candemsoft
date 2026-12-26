@@ -1,10 +1,8 @@
 /**
  * Contact form integration point.
  *
- * Set NEXT_PUBLIC_CONTACT_ENDPOINT to any endpoint that accepts a JSON POST
- * (Formspree, a Vercel function, a CRM webhook…). Without it the form still
- * works: it opens the visitor's email app with the message pre-filled (also used when the endpoint fails,
- * so a message is never lost).
+ * NEXT_PUBLIC_CONTACT_ENDPOINT: any endpoint that accepts a JSON POST. If it is missing or fails the form
+ * shows an error; it never opens the visitor's email app.
  */
 export type ContactPayload = {
   name: string;
@@ -15,9 +13,9 @@ export type ContactPayload = {
   locale: string;
 };
 
-export type ContactResult = { status: "sent" } | { status: "mailto" } | { status: "error" };
+export type ContactResult = { status: "sent" } | { status: "error" };
 
-export async function submitContact(payload: ContactPayload, fallbackEmail: string): Promise<ContactResult> {
+export async function submitContact(payload: ContactPayload): Promise<ContactResult> {
   const endpoint = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT;
   if (endpoint) {
     try {
@@ -28,11 +26,8 @@ export async function submitContact(payload: ContactPayload, fallbackEmail: stri
       });
       if (res.ok) return { status: "sent" };
     } catch {
-      // fall through to the email app below
+      // shown as an error below
     }
   }
-  const body = [payload.message, "", "—", payload.name, payload.email, payload.phone].filter((l) => l !== undefined).join("\n");
-  const url = `mailto:${fallbackEmail}?subject=${encodeURIComponent(`[${payload.topic}] ${payload.name}`)}&body=${encodeURIComponent(body)}`;
-  window.location.href = url;
-  return { status: "mailto" };
+  return { status: "error" };
 }

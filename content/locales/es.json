@@ -283,7 +283,6 @@
       "submit": "Enviar",
       "sending": "Enviando…",
       "success": "Mensaje recibido. Gracias.",
-      "mailtoFallback": "Se ha abierto tu aplicación de correo. Puedes enviar el mensaje desde allí.",
       "error": "No se pudo enviar. Escríbenos directamente a info@candemsoft.com.",
       "errors": {
         "name": "Escribe tu nombre.",

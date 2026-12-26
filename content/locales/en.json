@@ -281,7 +281,6 @@
       "submit": "Send",
       "sending": "Sending…",
       "success": "Message received. Thank you.",
-      "mailtoFallback": "Your email app has opened. You can send the message from there.",
       "error": "Couldn't send. Please write to info@candemsoft.com directly.",
       "errors": {
         "name": "Please enter your name.",
