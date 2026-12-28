@@ -56,18 +56,13 @@ export function Footer({ lang, dict, items }: { lang: Locale; dict: Dictionary; 
             <MonoLabel as="p">{dict.footer.reach}</MonoLabel>
             <ul className="mt-4 space-y-2">
               <li>
-                <a href={`tel:${contact.phoneHref}`} className="whitespace-nowrap text-stone-400 transition-colors hover:text-paper-100">
-                  {contact.phone}
-                </a>
-              </li>
-              <li>
                 <a
                   href={contact.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-stone-400 transition-colors hover:text-paper-100"
                 >
-                  WhatsApp ↗
+                  WhatsApp: {contact.phone}
                 </a>
               </li>
               <li className="text-stone-400">{contact.city[lang]}</li>

@@ -26,9 +26,6 @@ export function ContactBlock({ lang, dict }: { lang: Locale; dict: Dictionary })
           <ButtonLink href={contact.whatsapp} variant="outline" arrow="↗" className="border-ink-950/40 hover:border-ink-950">
             {dict.home.contactWhatsapp}
           </ButtonLink>
-          <ButtonLink href={`tel:${contact.phoneHref}`} variant="outline" arrow={false} className="border-ink-950/40 hover:border-ink-950">
-            {contact.phone}
-          </ButtonLink>
         </div>
       </div>
     </section>

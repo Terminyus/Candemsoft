@@ -439,8 +439,8 @@ export function Cta({ lang, dict }: { lang: Locale; dict: Dictionary }) {
           <Link href={v5Href(lang, "contact")} className="inline-flex min-h-12 items-center justify-center rounded-lg bg-white px-7 font-semibold text-corp-ink hover:bg-corp-ink hover:text-white">
             {t.ctaPrimary} →
           </Link>
-          <a href={`tel:${contact.phoneHref}`} className="font-semibold text-white underline underline-offset-4">
-            {contact.phone}
+          <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="font-semibold text-white underline underline-offset-4">
+            WhatsApp: {contact.phone}
           </a>
           <a href={`mailto:${contact.email}`} className="font-semibold text-white underline underline-offset-4">
             {contact.email}

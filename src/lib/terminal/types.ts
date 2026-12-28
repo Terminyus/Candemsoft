@@ -42,6 +42,6 @@ export type TermData = {
   projects: { slug: string; name: string; href: string; live: boolean }[];
   products: { slug: string; name: string; href: string }[];
   services: { slug: string; aliases: string[]; title: string; summary: string; href: string }[];
-  contact: { email: string; phone: string; phoneHref: string; whatsapp: string; contactHref: string };
+  contact: { email: string; whatsapp: string; contactHref: string };
   strings: TermStrings;
 };

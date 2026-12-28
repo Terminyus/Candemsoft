@@ -9,7 +9,7 @@ type Props = {
   title: string;
   button: string;
   href: string;
-  contact: { email: string; phone: string; phoneHref: string; whatsapp: string };
+  contact: { email: string; phone: string; whatsapp: string };
 };
 
 /** Types a command when it scrolls into view, then prints the real ways to reach us. */
@@ -49,8 +49,7 @@ export function CtaTerminal({ prompt, title, button, href, contact }: Props) {
 
   const lines = [
     { k: "email", v: contact.email, h: `mailto:${contact.email}` },
-    { k: "phone", v: contact.phone, h: `tel:${contact.phoneHref}` },
-    { k: "whatsapp", v: "0850 303 12 55", h: contact.whatsapp },
+    { k: "whatsapp", v: contact.phone, h: contact.whatsapp },
   ];
 
   return (

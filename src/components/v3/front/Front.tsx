@@ -207,7 +207,7 @@ export async function Front({ lang, dict }: { lang: Locale; dict: Dictionary }) 
               {site.contact.email}
             </a>
             <br />
-            <a href={`tel:${site.contact.phoneHref}`}>{site.contact.phone}</a>
+            <a href={site.contact.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp: {site.contact.phone}</a>
           </p>
           <Link href={v3Href(lang, "contact")} className="v3-kicker v3-noprint mt-4 inline-block underline underline-offset-4">
             {t.lettersTitle} →

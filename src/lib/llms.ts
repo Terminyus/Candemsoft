@@ -34,7 +34,7 @@ export async function buildLlms(full: boolean): Promise<string> {
     `> ${about.en}`,
     "",
     `- ${lang === "tr" ? "Site" : "Site"}: ${siteUrl}`,
-    `- E-posta: ${site.contact.email} · Telefon: ${site.contact.phone} · ${site.contact.city.tr}`,
+    `- E-posta: ${site.contact.email} · WhatsApp: ${site.contact.phone} · ${site.contact.city.tr}`,
     "",
     "## Ürünler / Products",
     ...productLines("tr", full),

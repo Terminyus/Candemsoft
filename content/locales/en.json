@@ -128,7 +128,7 @@
         "desc": "service summary"
       },
       {
-        "cmd": "mail · whatsapp · tel",
+        "cmd": "mail · whatsapp",
         "desc": "reach us"
       },
       {
@@ -289,7 +289,6 @@
         "consent": "Consent is required to continue."
       }
     },
-    "phoneLabel": "Phone",
     "locationLabel": "Location"
   },
   "cookies": {

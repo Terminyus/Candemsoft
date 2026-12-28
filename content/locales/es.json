@@ -128,7 +128,7 @@
         "desc": "resumen del servicio"
       },
       {
-        "cmd": "mail · whatsapp · tel",
+        "cmd": "mail · whatsapp",
         "desc": "contáctanos"
       },
       {
@@ -261,7 +261,6 @@
     "title": "Cuéntanos qué quieres construir.",
     "lead": "Rellena el formulario o escríbenos directamente. Una idea, una solicitud de presupuesto o una pregunta sobre un sistema existente.",
     "direct": "Directamente",
-    "phoneLabel": "Teléfono",
     "locationLabel": "Ubicación",
     "form": {
       "name": "Tu nombre",

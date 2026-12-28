@@ -13,7 +13,7 @@ export function V3Footer({ lang, dict }: { lang: Locale; dict: Dictionary }) {
   const rows = [
     { k: t.owner, v: "Candemsoft" },
     { k: t.address, v: contact.city[lang] },
-    { k: t.contact, v: `${contact.email} · ${contact.phone}` },
+    { k: t.contact, v: `${contact.email} · WhatsApp: ${contact.phone}` },
     { k: t.newsroom, v: team.map((m) => m.name).join(", ") },
     { k: t.typesetting, v: "Fraunces, Newsreader, Libre Franklin" },
     { k: t.printing, v: t.printingValue },

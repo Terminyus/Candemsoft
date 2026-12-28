@@ -34,13 +34,8 @@ export function V4Footer({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             </a>
           </li>
           <li>
-            <a href={`tel:${contact.phoneHref}`} className="hover:text-signal">
-              {contact.phone}
-            </a>
-          </li>
-          <li>
             <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="hover:text-signal">
-              WhatsApp ↗
+              WhatsApp: {contact.phone}
             </a>
           </li>
           <li>{contact.city[lang]}</li>

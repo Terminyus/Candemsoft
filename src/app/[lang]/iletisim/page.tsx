@@ -21,7 +21,6 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/iletisi
   const { contact } = getSite();
   const direct = [
     { label: "E-posta", value: contact.email, href: `mailto:${contact.email}` },
-    { label: t.phoneLabel, value: contact.phone, href: `tel:${contact.phoneHref}` },
     { label: "WhatsApp", value: "0850 303 12 55 ↗", href: contact.whatsapp, external: true },
     { label: t.locationLabel, value: contact.city[lang] },
   ];

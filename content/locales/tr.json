@@ -128,7 +128,7 @@
         "desc": "hizmet özeti"
       },
       {
-        "cmd": "mail · whatsapp · tel",
+        "cmd": "mail · whatsapp",
         "desc": "bize ulaşın"
       },
       {
@@ -289,7 +289,6 @@
         "consent": "Devam etmek için onay gerekiyor."
       }
     },
-    "phoneLabel": "Telefon",
     "locationLabel": "Konum"
   },
   "cookies": {

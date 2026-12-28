@@ -126,13 +126,13 @@ export function organizationJsonLd(lang: Locale, description: string) {
         description,
         foundingDate: String(site.foundedYear),
         email: site.contact.email,
-        telephone: site.contact.phoneHref,
         address: { "@type": "PostalAddress", addressLocality: "İstanbul", addressCountry: "TR" },
         contactPoint: {
           "@type": "ContactPoint",
           contactType: "customer service",
           email: site.contact.email,
-          telephone: site.contact.phoneHref,
+          // WhatsApp only: the number takes no calls, so no `telephone` anywhere.
+          url: site.contact.whatsapp,
           availableLanguage: ["Turkish", "English", "Spanish"],
         },
         sameAs,

@@ -11,7 +11,7 @@ type Props = {
   lang: Locale;
   home: string;
   items: { key: string; label: string; href: string }[];
-  contact: { email: string; phone: string; phoneHref: string };
+  contact: { email: string; phone: string; whatsapp: string };
   labels: { topbar: string; quote: string; quoteHref: string; menu: string; close: string; language: string; primary: string };
 };
 
@@ -59,8 +59,8 @@ export function V5Header({ lang, home, items, contact, labels }: Props) {
         <div className="container-site flex h-10 items-center justify-between gap-6">
           <span>{labels.topbar}</span>
           <span className="flex items-center gap-6">
-            <a href={`tel:${contact.phoneHref}`} className="hover:text-white">
-              {contact.phone}
+            <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="hover:text-white">
+              WhatsApp: {contact.phone}
             </a>
             <a href={`mailto:${contact.email}`} className="hover:text-white">
               {contact.email}
@@ -113,8 +113,8 @@ export function V5Header({ lang, home, items, contact, labels }: Props) {
               {labels.quote}
             </Link>
             <div className="space-y-2 text-corp-muted">
-              <a href={`tel:${contact.phoneHref}`} className="block">
-                {contact.phone}
+              <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="block">
+                WhatsApp: {contact.phone}
               </a>
               <a href={`mailto:${contact.email}`} className="block">
                 {contact.email}

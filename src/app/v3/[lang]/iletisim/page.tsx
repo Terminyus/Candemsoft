@@ -30,14 +30,6 @@ export default async function Page({ params }: PageProps<"/v3/[lang]/iletisim">)
               </dd>
             </div>
             <div>
-              <dt className="v3-kicker text-news-gray">{t.phoneLabel}</dt>
-              <dd className="v3-sub text-xl">
-                <a href={`tel:${contact.phoneHref}`} className="hover:text-ember">
-                  {contact.phone}
-                </a>
-              </dd>
-            </div>
-            <div>
               <dt className="v3-kicker text-news-gray">WhatsApp</dt>
               <dd className="v3-sub text-xl">
                 <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="hover:text-ember">

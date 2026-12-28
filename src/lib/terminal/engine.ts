@@ -20,8 +20,7 @@ const verbs = {
   open: ["open", "ac", "goster", "show", "abrir"],
   cat: ["cat", "oku", "read", "leer"],
   mail: ["mail", "email", "eposta", "e-posta", "correo"],
-  whatsapp: ["whatsapp", "wa"],
-  tel: ["tel", "ara", "call", "phone", "telefon", "telefono", "llamar"],
+  whatsapp: ["whatsapp", "wa", "tel", "ara", "call", "phone", "telefon", "telefono", "llamar"],
   lang: ["lang", "dil", "language", "idioma"],
   whoami: ["whoami", "kimim", "quiensoy"],
   pwd: ["pwd"],
@@ -49,7 +48,7 @@ function matchBy<T extends { slug: string }>(items: T[], arg: string, name: (t: 
 export function vocabulary(data: TermData): string[] {
   const words = new Set<string>();
   data.routes.forEach((r) => words.add(r.command));
-  ["help", "ls", "open", "cat", "clear", "mail", "whatsapp", "tel", "lang", "whoami"].forEach((w) => words.add(w));
+  ["help", "ls", "open", "cat", "clear", "mail", "whatsapp", "lang", "whoami"].forEach((w) => words.add(w));
   const local: Partial<Record<TermData["lang"], string[]>> = { tr: ["yardim", "ac", "temizle"], es: ["ayuda", "abrir", "limpiar"] };
   local[data.lang]?.forEach((w) => words.add(w));
   return [...words];
@@ -137,8 +136,6 @@ export function run(data: TermData, input: string, pathname = "/"): TermResult {
       lines: [{ kind: "text", text: fill(s.opening, { target: "WhatsApp" }), tone: "ok" }],
       action: { type: "external", href: data.contact.whatsapp },
     };
-  if (verb === "tel")
-    return { lines: [{ kind: "links", items: [{ label: data.contact.phone, href: `tel:${data.contact.phoneHref}`, external: true }] }] };
 
   if (verb === "lang") {
     const codes = Object.keys(data.langHrefs) as TermData["lang"][];

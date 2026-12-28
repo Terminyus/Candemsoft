@@ -15,7 +15,7 @@ const data: TermData = {
   projects: [{ slug: "kredi-turbo", name: "Kredi Turbo", href: "/projeler/kredi-turbo", live: true }],
   products: [{ slug: "seyyah", name: "Seyyah", href: "/urunler#seyyah" }],
   services: [{ slug: "yapay-zeka", aliases: ["yapay-zeka", "ai"], title: "Yapay zekâ", summary: "…", href: "/hizmetler#yapay-zeka" }],
-  contact: { email: "info@candemsoft.com", phone: "+90", phoneHref: "+90", whatsapp: "https://wa.me/1", contactHref: "/iletisim" },
+  contact: { email: "info@candemsoft.com", whatsapp: "https://wa.me/1", contactHref: "/iletisim" },
   strings: {
     user: "u", helpIntro: "", helpMore: "", more: [], notFound: "komut bulunamadı: {cmd}", didYouMean: "?",
     going: "→ {target}", opening: "", noMatch: "eşleşme yok: {arg}", needArg: "{usage}", whoami: "", sudo: "",

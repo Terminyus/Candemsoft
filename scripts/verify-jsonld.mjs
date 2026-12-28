@@ -68,8 +68,8 @@ function validateEntity(entity, relPath) {
     if (!entity.name || typeof entity.name !== "string") errors.push(`${relPath}: Organization missing name`);
     if (!entity.url || !entity.url.startsWith("http")) errors.push(`${relPath}: Organization missing or invalid url`);
     if (!entity.logo || !entity.logo.startsWith("http")) errors.push(`${relPath}: Organization missing or invalid logo`);
-    if (!entity.contactPoint || !entity.contactPoint.email || !entity.contactPoint.telephone) {
-      errors.push(`${relPath}: Organization missing contactPoint with email and telephone`);
+    if (!entity.contactPoint || !entity.contactPoint.email || !entity.contactPoint.url || entity.telephone || entity.contactPoint.telephone) {
+      errors.push(`${relPath}: Organization needs contactPoint with email and WhatsApp url, and no telephone`);
     }
     if (!entity.address || entity.address["@type"] !== "PostalAddress" || !entity.address.addressLocality || !entity.address.addressCountry) {
       errors.push(`${relPath}: Organization missing address with PostalAddress, locality, country`);
