@@ -20,8 +20,7 @@ export default async function Page({ params }: PageProps<"/v2/[lang]/iletisim">)
   const { contact } = getSite();
   const direct = [
     { k: "E-mail", v: contact.email, h: `mailto:${contact.email}` },
-    { k: t.phoneLabel, v: contact.phone, h: `tel:${contact.phoneHref}` },
-    { k: "WhatsApp", v: "wa.me/905349334631 ↗", h: contact.whatsapp },
+    { k: "WhatsApp", v: contact.phone, h: contact.whatsapp },
     { k: t.locationLabel, v: contact.city[lang] },
   ];
   return (

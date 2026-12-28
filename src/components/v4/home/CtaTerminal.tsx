@@ -50,7 +50,7 @@ export function CtaTerminal({ prompt, title, button, href, contact }: Props) {
   const lines = [
     { k: "email", v: contact.email, h: `mailto:${contact.email}` },
     { k: "phone", v: contact.phone, h: `tel:${contact.phoneHref}` },
-    { k: "whatsapp", v: "wa.me/905349334631", h: contact.whatsapp },
+    { k: "whatsapp", v: "0850 303 12 55", h: contact.whatsapp },
   ];
 
   return (

@@ -18,7 +18,7 @@ export default async function Page({ params }: PageProps<"/v5/[lang]/iletisim">)
   const rows = [
     { k: t.form.email, v: contact.email, href: `mailto:${contact.email}` },
     { k: t.form.phone, v: contact.phone, href: `tel:${contact.phoneHref}` },
-    { k: "WhatsApp", v: "wa.me/905349334631", href: contact.whatsapp, ext: true },
+    { k: "WhatsApp", v: "0850 303 12 55", href: contact.whatsapp, ext: true },
     { k: dict.v5.location, v: contact.city[lang] },
   ];
   return (

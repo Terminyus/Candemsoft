@@ -23,7 +23,7 @@ export default async function Page({ params }: PageProps<"/v4/[lang]/iletisim">)
           <span className="text-dev-key">const</span> <span className="text-dev-fn">contact</span> = {"{"}
           {"\n  "}email: <a href={`mailto:${contact.email}`} className="text-dev-str underline decoration-dev-str/50 underline-offset-4 hover:decoration-dev-str">&quot;{contact.email}&quot;</a>,
           {"\n  "}phone: <a href={`tel:${contact.phoneHref}`} className="text-dev-str underline decoration-dev-str/50 underline-offset-4 hover:decoration-dev-str">&quot;{contact.phone}&quot;</a>,
-          {"\n  "}whatsapp: <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="text-dev-str underline decoration-dev-str/50 underline-offset-4 hover:decoration-dev-str">&quot;wa.me/905349334631&quot;</a>,
+          {"\n  "}whatsapp: <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="text-dev-str underline decoration-dev-str/50 underline-offset-4 hover:decoration-dev-str">&quot;0850 303 12 55&quot;</a>,
           {"\n  "}city: <span className="text-dev-str">&quot;{contact.city[lang]}&quot;</span>,
           {"\n}"};
         </pre>

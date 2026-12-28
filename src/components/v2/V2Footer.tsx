@@ -86,13 +86,8 @@ export function V2Footer({ lang, dict }: { lang: Locale; dict: Dictionary }) {
               {dict.footer.reach}
             </li>
             <li>
-              <a href={`tel:${contact.phoneHref}`} className="whitespace-nowrap hover:text-signal text-sm">
-                {contact.phone}
-              </a>
-            </li>
-            <li>
-              <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="hover:text-signal text-sm">
-                WhatsApp ↗
+              <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="whitespace-nowrap hover:text-signal text-sm">
+                WhatsApp: {contact.phone}
               </a>
             </li>
             <li className="text-sm">{contact.city[lang]}</li>

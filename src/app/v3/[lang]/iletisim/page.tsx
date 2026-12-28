@@ -41,7 +41,7 @@ export default async function Page({ params }: PageProps<"/v3/[lang]/iletisim">)
               <dt className="v3-kicker text-news-gray">WhatsApp</dt>
               <dd className="v3-sub text-xl">
                 <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="hover:text-ember">
-                  wa.me/905349334631 ↗
+                  0850 303 12 55 ↗
                 </a>
               </dd>
             </div>

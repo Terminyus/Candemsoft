@@ -302,7 +302,7 @@ test("organizationJsonLd returns valid Organization and WebSite schema nodes", (
     assert.equal(org.description, desc);
     assert.equal(org.foundingDate, "2025");
     assert.equal(org.email, "info@candemsoft.com");
-    assert.equal(org.telephone, "+90 534 933 46 31");
+    assert.equal(org.telephone, "+908503031255");
 
     // Address: city and country only, NO fabricated street address
     const address = org.address as Record<string, string>;
@@ -318,7 +318,7 @@ test("organizationJsonLd returns valid Organization and WebSite schema nodes", (
     assert.equal(cp["@type"], "ContactPoint");
     assert.equal(cp.contactType, "customer service");
     assert.equal(cp.email, "info@candemsoft.com");
-    assert.equal(cp.telephone, "+90 534 933 46 31");
+    assert.equal(cp.telephone, "+908503031255");
     assert.deepEqual(cp.availableLanguage, ["Turkish", "English", "Spanish"]);
 
     // SameAs profiles

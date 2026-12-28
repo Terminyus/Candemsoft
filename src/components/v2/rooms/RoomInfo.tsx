@@ -6,6 +6,7 @@ import type { Dictionary } from "@/lib/dictionary";
 import { asset } from "@/lib/static";
 import { cn } from "@/components/ui/cn";
 import { parseSocialUrl } from "@/lib/social";
+import { whatsappUrl } from "@/lib/whatsapp";
 import { SocialIcon } from "@/components/v2/SocialIcon";
 
 /** Colours a room hands to the shared info block. */
@@ -59,8 +60,8 @@ export function StoreButtons({ product, dict, theme }: { product: Product; dict:
     product.links.appStore && { href: product.links.appStore, label: t.appStore },
     product.links.googlePlay && { href: product.links.googlePlay, label: t.googlePlay },
     product.links.web && { href: product.links.web, label: t.web },
+    { href: whatsappUrl(product.name), label: dict.home.contactWhatsapp },
   ].filter((l): l is { href: string; label: string } => Boolean(l));
-  if (!links.length) return null;
   return (
     <div className="flex flex-wrap gap-3">
       {links.map((l, i) => (
